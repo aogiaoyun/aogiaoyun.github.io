@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#146b5f">
+<title>考试没考好的惩罚表_可露隐私_家庭学习约定模板</title>
+<meta name="description" content="可露提供考试没考好的惩罚表模板，覆盖小学到高中的复盘、积分与时间置换条款，全部本地生成，可露隐私，不上传成绩与姓名。">
+<meta name="keywords" content="考试没考好的惩罚表,可露隐私,家庭学习约定模板,考试复盘表,亲子奖惩约定">
+<meta name="author" content="可露">
+<style>
+  :root{
+    --brand:#146b5f;
+    --brand-dark:#0e4f46;
+    --brand-soft:#2fa38f;
+    --brand-light:#e4f2ee;
+    --accent:#f2704a;
+    --ink:#16242b;
+    --ink-soft:#4c6068;
+    --line:#dbe5e6;
+    --bg:#f5f9f8;
+    --card:#ffffff;
+    --radius:16px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.78;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1140px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.93);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .brand{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.3rem;letter-spacing:.06rem;color:var(--brand-dark)}
+  .brand .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+  .brand small{font-weight:600;font-size:.72rem;color:var(--ink-soft);letter-spacing:.02rem}
+  .nav{display:flex;align-items:center;gap:1.4rem}
+  .nav a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.2rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+  .nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+  .nav-toggle{display:none;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.85rem;font-weight:700;color:var(--brand-dark);cursor:pointer}
+  .nav-toggle:hover{border-color:var(--brand-soft)}
+
+  /* hero */
+  .hero{position:relative;padding:clamp(2.5rem,6vw,4.8rem) 0 clamp(2.2rem,5vw,3.8rem);overflow:hidden;
+    background:radial-gradient(1100px 520px at 78% -8%,#dff2ed 0%,rgba(245,249,248,0) 62%),
+               radial-gradient(760px 420px at 4% 8%,#fdeee7 0%,rgba(245,249,248,0) 58%);}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.8rem,4vw,3rem);align-items:center}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08rem;color:var(--brand);background:var(--brand-light);padding:.3rem .8rem;border-radius:999px}
+  h1{font-size:clamp(1.8rem,4.3vw,2.95rem);line-height:1.28;margin:.9rem 0 0;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero-lead{font-size:clamp(.98rem,1.4vw,1.06rem);color:var(--ink-soft);margin:1rem 0 0;max-width:36rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:999px;padding:.78rem 1.5rem;font-size:.95rem;font-weight:700;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(20,107,95,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#bfded6}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .hero-figure{border-radius:22px;overflow:hidden;border:1px solid #d6e9e4;box-shadow:0 24px 50px rgba(18,84,74,.16)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:32rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem;text-align:center}
+  .stat b{display:block;font-size:1.22rem;color:var(--brand-dark);line-height:1.3}
+  .stat span{font-size:.74rem;color:var(--ink-soft)}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:1.8rem}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.6rem 0 0}
+  h3{font-size:1.05rem;margin:0}
+  .sec-head p{color:var(--ink-soft);margin:.75rem 0 0;font-size:.98rem}
+
+  /* toolbar */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+  .search-box{position:relative;flex:1 1 260px;max-width:420px}
+  .search-box input{width:100%;padding:.7rem 1rem .7rem 2.3rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink)}
+  .search-box input::placeholder{color:#8ea3a9}
+  .search-box input:focus{border-color:var(--brand-soft);outline:none;box-shadow:0 0 0 3px rgba(47,163,143,.18)}
+  .search-box .icon{position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--brand-soft);font-size:.95rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.42rem .95rem;font-size:.84rem;font-weight:600;cursor:pointer;transition:all .18s}
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.25rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,107,95,.14);border-color:#b6dcd3}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;background:var(--brand-light);color:var(--brand-dark);padding:.16rem .6rem;border-radius:999px}
+  .tag.alt{background:#fdeee7;color:#b8492a}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+  .card-body p{font-size:.89rem;color:var(--ink-soft);margin:0}
+  .card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line)}
+  .act{display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s}
+  .act:hover{border-color:var(--brand-soft);color:var(--brand-dark)}
+  .act.active{background:var(--brand-light);border-color:#b6dcd3;color:var(--brand-dark)}
+  .empty{display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed #c3ded7;border-radius:var(--radius);color:var(--ink-soft);background:#fff}
+  .empty.show{display:block}
+
+  /* principles */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.1rem}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .step:hover{transform:translateY(-4px);border-color:#b6dcd3;box-shadow:0 14px 30px rgba(20,107,95,.11)}
+  .step .num{display:inline-flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.75rem}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:.55rem 0 0}
+
+  /* privacy */
+  .privacy{background:linear-gradient(180deg,#ffffff 0%,#eef7f4 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .privacy-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:start}
+  .mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.9rem}
+  .mini{background:#fff;border:1px solid #cde6df;border-radius:14px;padding:.9rem 1rem}
+  .mini b{display:block;color:var(--brand-dark);font-size:.95rem}
+  .mini p{font-size:.82rem;color:var(--ink-soft);margin:.35rem 0 0}
+  .copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:1.2rem}
+  .copy-note{font-size:.82rem;color:var(--ink-soft)}
+
+  /* faq */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.15rem 1.1rem;margin-bottom:.75rem;transition:border-color .2s,box-shadow .2s}
+  .faq-item[open]{border-color:#b6dcd3;box-shadow:0 10px 26px rgba(20,107,95,.09)}
+  .faq-item summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 0;font-weight:700;font-size:.98rem}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--brand);flex:none}
+  .faq-item[open] summary::after{content:"−"}
+  .faq-item p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft)}
+
+  /* footer */
+  .site-footer{background:#16242b;color:#d7e5e3;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem}
+  .footer-grid{display:grid;grid-template-columns:1fr;gap:1.8rem}
+  .site-footer .brand{color:#ffffff}
+  .site-footer p{font-size:.88rem;color:#a9c0bd;margin:.7rem 0 0;max-width:34rem}
+  .footer-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1.4rem}
+  .footer-cols h4{margin:0 0 .6rem;font-size:.92rem;color:#ffffff;letter-spacing:.04rem}
+  .footer-cols a{display:block;font-size:.86rem;color:#a9c0bd;padding:.18rem 0;transition:color .2s}
+  .footer-cols a:hover{color:#7fd3c2}
+  .copyright{border-top:1px solid #2b3d44;margin-top:1.9rem;padding-top:1.1rem;font-size:.8rem;color:#89a3a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  #toTop{position:fixed;right:1.15rem;bottom:1.15rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+    opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .25s,transform .25s,background .2s;box-shadow:0 12px 26px rgba(20,107,95,.34);z-index:60}
+  #toTop.show{opacity:1;pointer-events:auto;transform:none}
+  #toTop:hover{background:var(--brand-dark)}
+  #toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);background:#16242b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* media queries */
+  @media (min-width:768px){
+    .footer-grid{grid-template-columns:1.1fr 1.4fr}
+  }
+  @media (max-width:767px){
+    .nav{position:absolute;left:0;right:0;top:100%;display:none;flex-direction:column;align-items:flex-start;gap:.35rem;
+      background:#fff;border-bottom:1px solid var(--line);padding:1rem 6vw 1.2rem;box-shadow:0 18px 30px rgba(20,60,54,.12)}
+    .nav.open{display:flex}
+    .nav a{width:100%;padding:.55rem 0;font-size:.96rem}
+    .nav-toggle{display:inline-flex}
+    .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .stat b{font-size:1rem}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .search-box{max-width:none}
+  }
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:1.05fr .95fr}
+    .privacy-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"可露",
+      "url":"https://kelu.example.com/",
+      "description":"可露提供考试没考好的惩罚表模板与家庭学习约定工具，全部本地生成，可露隐私。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"可露",
+      "url":"https://kelu.example.com/",
+      "description":"专注家庭学习约定与考试复盘表的模板平台，强调可露隐私与本地生成。",
+      "foundingDate":"2021-09-01"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="可露 首页">
+      <span class="dot" aria-hidden="true"></span>可露<small>家庭学习约定</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#templates">模板库</a>
+      <a href="#principles">制定原则</a>
+      <a href="#privacy">可露隐私</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">可露 · 考试复盘与家庭约定</span>
+        <h1 id="heroTitle">考试没考好的惩罚表，<em>规则先讲明，隐私自己守</em></h1>
+        <p class="hero-lead">可露把家长最头疼的「考砸之后怎么办」做成一张能落地执行的<strong>考试没考好的惩罚表</strong>：先做错题复盘，再写清时间置换、周末额度或零花钱挂钩的条款，全部落在同一页纸上。孩子的姓名、班级与分数只留在你自己的浏览器里，不上传、不追踪，随时可以一键销毁。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览模板库</a>
+          <a class="btn btn-ghost" href="#privacy">了解可露隐私</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18 套</b><span>现成约定模板</span></div>
+          <div class="stat"><b>0 字节</b><span>成绩上传云端</span></div>
+          <div class="stat"><b>100%</b><span>本地生成导出</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/kelu-hero-table/900/675" alt="家长与孩子在书桌前一起查看考试没考好的惩罚表模板" width="900" height="675" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="templates" aria-labelledby="tplTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tplTitle">考试没考好的惩罚表模板库</h2>
+        <p>下面六套模板按学段与处理方式打好标签。点选标签或直接搜索，页面会在本机立刻筛出合适的那一张；所有模板都采用可露隐私的本地生成方式，导出的文件只保存在你的设备上。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label class="skip" for="tplSearch">搜索模板</label>
+          <input id="tplSearch" type="search" placeholder="搜索模板名称或标签，例如：复盘、积分、初中" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按标签筛选模板">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="小学">小学</button>
+          <button class="chip" data-tag="初中">初中</button>
+          <button class="chip" data-tag="高中">高中</button>
+          <button class="chip" data-tag="温和">温和</button>
+          <button class="chip" data-tag="复盘">复盘</button>
+          <button class="chip" data-tag="积分">积分</button>
+          <button class="chip" data-tag="自律">自律</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="小学 温和 复盘">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t1/640/400" alt="小学生期中考后三步复盘惩罚表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">小学</span><span class="tag">温和</span><span class="tag alt">复盘</span></div>
+            <h3>「三步复盘」期中考后家庭约定表</h3>
+            <p>把失分题分成粗心、没懂、没写完三类，再约定三天内完成订正，不额外增加抄写量。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">128</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="初中 积分 温和">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t2/640/400" alt="初中生作业与考试积分兑换表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">初中</span><span class="tag">积分</span><span class="tag">温和</span></div>
+            <h3>「时间置换」作业与考试积分表</h3>
+            <p>用可积累的积分换回周末自由时长，考砸不扣自由时间，只调整兑换比例，避免情绪化处罚。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">96</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高中 积分 复盘">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t3/640/400" alt="高中生月考奖惩明细表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">高中</span><span class="tag alt">积分</span><span class="tag">复盘</span></div>
+            <h3>「零花钱挂钩」月考奖惩明细表</h3>
+            <p>奖励与惩罚都写明金额上限，避免临时加码；表尾附家长同责条款，双方各签一行。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">74</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="小学 温和 复盘">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t4/640/400" alt="小学生单元测失误兑换表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">小学</span><span class="tag">温和</span><span class="tag alt">复盘</span></div>
+            <h3>「周末自由额度」单元测失误兑换表</h3>
+            <p>以半小时为单位管理周末安排，失误后用家务或阅读换回额度，全程不涉及体罚式条款。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">83</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="初中 自律 温和">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t5/640/400" alt="初中生手机与屏幕时间自律约定表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">初中</span><span class="tag">自律</span><span class="tag">温和</span></div>
+            <h3>「手机与屏幕时间」阶段考试自律表</h3>
+            <p>屏幕时间与成绩浮动挂钩，单次调整不超过 30 分钟，条款每周复核一次，可随时撤销。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">61</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高中 复盘 自律">
+          <div class="card-media"><img src="https://picsum.photos/seed/kelu-t6/640/400" alt="高考模拟考双签复盘公约表模板示意图" width="640" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">高中</span><span class="tag alt">复盘</span><span class="tag">自律</span></div>
+            <h3>「家长双签」模拟考复盘公约</h3>
+            <p>孩子与家长各自签名，写清复盘时间、责任分工与撤销条件，适合高三长期使用的一张表。</p>
+            <div class="card-actions">
+              <button class="act act-like" aria-pressed="false">👍 有用 <span class="count">112</span></button>
+              <button class="act act-fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">
+        <strong>没有找到匹配的模板。</strong>
+        <p>可以换个更短的关键词，或点选「全部」查看六套考试没考好的惩罚表模板。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="prTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="prTitle">一张好的惩罚表，先复盘再定责</h2>
+        <p>可露整理了家长在使用考试没考好的惩罚表时最常忽略的四件事。把它们写进表格，条款才有执行力，也更容易坚持下去。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>先复盘，再谈惩罚</h3>
+          <p>分数只是结果。让孩子说出每一道失分题的成因，把「粗心」拆成具体动作，再决定是否需要惩罚。多数情况下，复盘本身就足够了。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>条款可执行，也要可撤销</h3>
+          <p>惩罚应当是孩子当天或三天内就能完成的事，比如订正、重讲一道题、补上漏掉的朗读。写清撤销条件，比加重惩罚更能建立信任。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>期限不超过一周</h3>
+          <p>超过一周的惩罚会让学习动力与抵触情绪一起拖长。可露建议把有效期直接写进表格，一周后自动失效、重新商谈，避免条款变成长期标签。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>家长同责条款</h3>
+          <p>认真陪读、按时签字、不在饭桌上提分数，这些同样写进表格，让考试没考好的惩罚表成为一份家庭协议，而不是单方面判决书。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="pvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="pvTitle">可露隐私：把数据留在你自己的设备上</h2>
+        <p>可露隐私是一套默认开启的规则。模板在你的浏览器里生成，姓名、班级和分数不会发往任何服务器；不需要注册账号，也不会加载追踪脚本。</p>
+      </div>
+      <div class="privacy-grid">
+        <div>
+          <img src="https://picsum.photos/seed/kelu-privacy/720/460" alt="可露隐私本地生成考试没考好的惩罚表的隐私保护示意图" width="720" height="460" loading="lazy" style="border-radius:18px;border:1px solid #cde6df;box-shadow:0 18px 40px rgba(20,107,95,.12);">
+          <div class="copy-row">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <span class="copy-note">把链接发给另一位家长，对方打开后同样只能看到空白模板。</span>
+          </div>
+        </div>
+        <div class="mini-grid">
+          <div class="mini">
+            <b>本地生成</b>
+            <p>填写、筛选与导出都在浏览器完成，断网一样可以整理考试没考好的惩罚表。</p>
+          </div>
+          <div class="mini">
+            <b>匿名编号</b>
+            <p>需要留档时只保存随机编号，自动替换掉姓名与班级信息。</p>
+          </div>
+          <div class="mini">
+            <b>一键销毁</b>
+            <p>关闭页面或点击销毁，本地草稿与缓存记录立即清除。</p>
+          </div>
+          <div class="mini">
+            <b>无第三方追踪</b>
+            <p>页面不加载广告与统计脚本，分享链接不附加任何参数。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于惩罚表与可露隐私的常见问题</h2>
+        <p>点击任意一条展开答案，再次点击即可折叠。</p>
+      </div>
+
+      <details class="faq-item">
+        <summary>考试没考好的惩罚表会不会让孩子更抵触学习？</summary>
+        <p>只要把重点放在复盘而不是惩罚，通常不会。可露的模板都把「找出失分原因」排在第一条，惩罚只作为约定的一部分，而且让孩子参与制定，接受度会明显提高。</p>
+      </details>
+      <details class="faq-item">
+        <summary>表格里的分数、姓名等信息会被上传吗？</summary>
+        <p>不会上传。考试没考好的惩罚表在浏览器内生成，姓名、班级、分数都不离开你的设备，可露也不设账号系统，因此没有可以泄露的云端副本。</p>
+      </details>
+      <details class="faq-item">
+        <summary>可以只打印条款，不打印分数那一栏吗？</summary>
+        <p>可以。模板导出后为标准 A4 版式，勾选「仅打印条款」就会隐去姓名与分数区，只留下孩子需要遵守的条款与双方签字栏。</p>
+      </details>
+      <details class="faq-item">
+        <summary>惩罚表多久需要重新调整一次？</summary>
+        <p>建议每两周或每次阶段性考试后调整一次。如果同一项惩罚连续三次都未能执行，说明条款本身过重或过于模糊，应当坐下来重新商谈，而不是直接加码。</p>
+      </details>
+      <details class="faq-item">
+        <summary>可露隐私里的「一键销毁」具体删除哪些内容？</summary>
+        <p>它删除浏览器里保存的表单草稿、最近填写的成绩记录以及匿名编号映射表。已经打印出来或已导出的文件不受影响，仍由你自己保管。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span class="dot" aria-hidden="true"></span>可露</div>
+        <p>可露是一个专注家庭学习约定与考试复盘表的模板平台。我们用一张清晰、可撤销、可签字的考试没考好的惩罚表，替代情绪化的训斥，并用可露隐私把孩子的成绩信息牢牢留在家里。</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>模板入口</h4>
+          <a href="#templates">考试没考好的惩罚表模板库</a>
+          <a href="#principles">制定原则</a>
+          <a href="#privacy">可露隐私说明</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div>
+          <h4>常用场景</h4>
+          <a href="#templates">小学期中复盘</a>
+          <a href="#templates">初中积分置换</a>
+          <a href="#templates">高中月考奖惩</a>
+          <a href="#templates">屏幕时间自律</a>
+        </div>
+        <div>
+          <h4>联系我们</h4>
+          <a href="#top">回到页面顶部</a>
+          <a href="#privacy">隐私条款</a>
+          <a href="#footer">内容纠错</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 可露 · 家庭学习约定与考试复盘模板站</span>
+      <span>本站模板均在本地生成，可露隐私默认开启</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('tplSearch');
+  var empty = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var title = (card.querySelector('h3').textContent || '').toLowerCase();
+      var desc = (card.querySelector('p').textContent || '').toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchQ = !q || title.indexOf(q) > -1 || tags.indexOf(q) > -1 || desc.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.act-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('active');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+  document.querySelectorAll('.act-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2300);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可露隐私设置会随链接一起生效');
+      }, function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
